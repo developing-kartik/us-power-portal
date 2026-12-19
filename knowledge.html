@@ -3,62 +3,201 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>US Power Market Analyst — Complete Master Knowledge</title>
+  <title>US Power Market Analyst — Unabridged Master Handbook</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased min-h-screen flex flex-col">
+<body class="bg-slate-950 text-slate-100 font-sans antialiased min-h-screen flex flex-col overflow-x-hidden">
 
-  <header class="bg-slate-900 border-b border-slate-800 sticky top-0 z-20">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
-      <div>
-        <h1 class="text-2xl font-bold text-sky-400">US Power Analyst Master Knowledge</h1>
-        <p class="text-xs text-slate-400 mt-0.5">Background &rarr; Physics &rarr; 9 ISO/RTOs &rarr; LMP/Ancillaries/Capacity &rarr; PCMs &rarr; Retail &rarr; Interviews</p>
+  <header class="bg-slate-900/95 backdrop-blur border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 space-y-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 class="text-xl sm:text-2xl font-bold text-sky-400">US Power Analyst Master Knowledge</h1>
+          <p class="text-xs text-slate-400">Teacher-Grade Reference: History &rarr; Physics &rarr; 9 RTOs &rarr; LMP/FTRs &rarr; RA/AS &rarr; PCMs &rarr; PPAs/BESS/Policy &rarr; Interviews</p>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <button id="modeBtn" type="button" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200">
+            Mode: Scroll All
+          </button>
+          <a href="./index.html" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200">&larr; Home</a>
+        </div>
       </div>
-      <nav class="flex flex-wrap gap-1.5 text-xs font-medium">
-        <a href="#bg" class="px-2 py-1 rounded bg-slate-800 border border-slate-700">Background</a>
-        <a href="#phys" class="px-2 py-1 rounded bg-slate-800 border border-slate-700">Physics</a>
-        <a href="#rtos" class="px-2 py-1 rounded bg-slate-800 border border-slate-700">9 RTOs</a>
-        <a href="#lmp" class="px-2 py-1 rounded bg-slate-800 border border-slate-700">LMP &amp; FTRs</a>
-        <a href="#as" class="px-2 py-1 rounded bg-slate-800 border border-slate-700">Ancillaries &amp; RA</a>
-        <a href="#pcm" class="px-2 py-1 rounded bg-slate-800 border border-slate-700">PCMs</a>
-        <a href="#retail" class="px-2 py-1 rounded bg-slate-800 border border-slate-700">Retail &amp; Policy</a>
-        <a href="#qa" class="px-2 py-1 rounded bg-sky-600 text-white">Interview Q&amp;A</a>
-        <a href="./index.html" class="px-2 py-1 rounded bg-slate-800 border border-slate-700">&larr; Home</a>
+
+      <nav id="tocNav" class="flex flex-wrap gap-1.5 text-xs font-medium">
+        <a href="#s0" data-target="s0" class="nav-pill px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700">0. History</a>
+        <a href="#s1" data-target="s1" class="nav-pill px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700">1. Physics &amp; Math</a>
+        <a href="#s2" data-target="s2" class="nav-pill px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700">2. 9 RTOs &amp; Seams</a>
+        <a href="#s3" data-target="s3" class="nav-pill px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700">3. LMP, FTRs &amp; Uplift</a>
+        <a href="#s4" data-target="s4" class="nav-pill px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700">4. Ancillaries &amp; RA</a>
+        <a href="#s5" data-target="s5" class="nav-pill px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700">5. PCM Theory</a>
+        <a href="#s6" data-target="s6" class="nav-pill px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700">6. PPAs, BESS &amp; Policy</a>
+        <a href="#s7" data-target="s7" class="nav-pill px-2.5 py-1 rounded bg-sky-600 text-white">7. Interview Q&amp;A</a>
       </nav>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-4 py-8 space-y-8 flex-1 w-full text-sm text-slate-300 leading-relaxed">
+  <main class="max-w-6xl mx-auto px-4 py-8 space-y-8 flex-1 w-full text-sm text-slate-300 leading-relaxed break-words">
 
-    <section id="bg" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+    <!-- 0. HISTORY -->
+    <section id="s0" class="chapter scroll-mt-32 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
       <h2 class="text-xl font-bold text-white">0. Historical Background: Why US Wholesale Markets Exist</h2>
-      <p>Historically, vertically integrated utilities held regional monopolies with cost-of-service tariffs. In the 1990s–2000s, open-access transmission rules (FERC Orders 888/889 and Order 2000) unbundled generation from wires and encouraged Independent System Operators (ISOs) and Regional Transmission Organizations (RTOs) to run competitive wholesale auctions and non-discriminatory transmission access.</p>
-      <p><strong>Why consulting firms hire analysts:</strong> Even inside organized markets, capital allocation is hard. Developers, utilities, banks, and data-center buyers need forward price curves, basis/congestion risk, capacity revenue expectations, and regulatory/queue stress tests.</p>
+      <p>Until the late 20th century, most US power was sold under vertically integrated, cost-of-service monopolies: one utility owned generation, transmission, and distribution, and regulators approved a rate of return on its capital base. That worked when economies of scale kept pushing unit costs down, but inflation, nuclear cost overruns, and independent power producers changed the math.</p>
+      <p><strong>Regulatory inflection points:</strong> PURPA (1978) opened generation to qualifying facilities; EPAct 1992 expanded wholesale competition; FERC Orders 888 and 889 (1996) mandated open-access transmission tariffs and OASIS transparency; Order 2000 (1999) encouraged Regional Transmission Organizations (RTOs) to separate grid operation from asset ownership.</p>
+      <p><strong>Why consulting &amp; analytics firms exist:</strong> Deregulation did not eliminate physical bottlenecks or capital risk. Developers, utilities, banks, and hyperscalers pay firms like ICF, Energy Exemplar, and Aurora for fundamental price curves, basis/congestion studies, queue-delay haircuts, and regulatory/tariff impact memos.</p>
     </section>
 
-    <section id="phys" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
-      <h2 class="text-xl font-bold text-white">1. Basics: AC Physics, Merit Order &amp; Core Math</h2>
-      <p>Electricity cannot be stored cheaply at grid scale without dedicated assets, so frequency (60 Hz in North America) must stay balanced every second. Generators submit supply offers ($/MWh across MW blocks); operators dispatch lowest-cost resources first (merit order) while honoring thermal limits, ramp rates, and N-1 contingencies.</p>
-      <ul class="list-disc pl-5 space-y-1">
-        <li><strong>SCUC (Unit Commitment):</strong> Integer/binary decisions—which slow-start plants turn on, startup costs, minimum up/down times.</li>
-        <li><strong>SCED (Economic Dispatch):</strong> Continuous MW allocation per interval under security constraints.</li>
-        <li><strong>Capacity Factor:</strong> <code>MWh / (MW &times; hours)</code>.</li>
-        <li><strong>Spark Spread:</strong> <code>Power ($/MWh) - Gas ($/MMBtu) &times; Heat Rate (MMBtu/MWh)</code>; clean spark spreads deduct emissions costs.</li>
-        <li><strong>Capture / Realization Ratio:</strong> Generation-weighted price divided by flat hub price (captures midday solar/wind cannibalization).</li>
+    <!-- 1. PHYSICS & MATH -->
+    <section id="s1" class="chapter scroll-mt-32 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <h2 class="text-xl font-bold text-white">1. Grid Physics, Merit Order &amp; Worked Analyst Math</h2>
+      <p>In North America, AC grids operate at 60 Hz. Because bulk electricity cannot be stored cheaply on the fly without dedicated assets, supply and demand (plus losses) must balance continuously. Generators submit offer curves ($/MWh across MW blocks), and operators dispatch cheapest-first (merit order) while enforcing thermal limits, ramp rates, and N-1 contingency rules.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-slate-950/70 border border-slate-800 rounded-lg p-4 space-y-1.5">
+          <h3 class="font-semibold text-sky-400">SCUC vs. SCED</h3>
+          <p><strong>SCUC (Unit Commitment):</strong> Integer/binary optimization over hours/days—which slow-start thermal units turn on, startup/shutdown costs, minimum up/down times, and reserve commitments.</p>
+          <p><strong>SCED (Economic Dispatch):</strong> Continuous MW allocation every 5–15 minutes using power-transfer distribution factors (PTDFs) and contingency limits.</p>
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-lg p-4 space-y-1.5">
+          <h3 class="font-semibold text-emerald-400">Core Formulas</h3>
+          <p><strong>Capacity Factor:</strong> <code>MWh / (MW &times; hours)</code></p>
+          <p><strong>Spark Spread:</strong> <code>Power - (Gas &times; Heat Rate)</code></p>
+          <p><strong>Clean Spark Spread:</strong> <code>Spark - (CO2 Price &times; Emission Factor)</code></p>
+          <p><strong>Capture Ratio:</strong> <code>Generation-Weighted Avg Price / Time-Weighted Hub Price</code></p>
+        </div>
+      </div>
+      <div class="bg-slate-950/70 border border-slate-800 rounded-lg p-4 space-y-1">
+        <h3 class="font-semibold text-amber-400">Worked Example (Interview Mental Math)</h3>
+        <p>Suppose Hub Power = $45/MWh, Henry Hub Gas = $3.50/MMBtu, CCGT Heat Rate = 7.0 MMBtu/MWh, VOM = $3/MWh. Fuel cost = <code>3.50 &times; 7.0 = $24.50/MWh</code>; variable cost = <code>$27.50/MWh</code>; margin = <code>$17.50/MWh</code>. If a solar plant averages $26/MWh generation-weighted while the hub averages $40/MWh, its capture ratio is <code>0.65</code> (35% cannibalization discount).</p>
+      </div>
+    </section>
+
+    <!-- 2. 9 RTOs & SEAMS -->
+    <section id="s2" class="chapter scroll-mt-32 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <h2 class="text-xl font-bold text-white">2. The 9 North American ISO/RTOs, Interconnections &amp; Seams</h2>
+      <p><strong>Count explanation:</strong> Inside the US there are <strong>7</strong> ISOs/RTOs (6 FERC-regulated plus ERCOT under Texas oversight). Adding Canada&rsquo;s <strong>AESO</strong> and <strong>IESO</strong> produces the classic <strong>9-operator</strong> shorthand (and the ISO/RTO Council roster also lists Nova Scotia&rsquo;s IESO-NS).</p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-left border border-slate-800">
+          <thead class="bg-slate-950 text-slate-400 uppercase">
+            <tr>
+              <th class="p-2.5">Operator</th>
+              <th class="p-2.5">Footprint</th>
+              <th class="p-2.5">Interconnection</th>
+              <th class="p-2.5">Pricing &amp; Adequacy</th>
+              <th class="p-2.5">Key Analyst Nuance</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800">
+            <tr><td class="p-2.5 font-semibold text-white">PJM</td><td class="p-2.5">Mid-Atlantic, parts of Midwest/South</td><td class="p-2.5">Eastern</td><td class="p-2.5">Nodal LMP + BRA Capacity</td><td class="p-2.5">Data-center load growth, queue backlog, tight reserve margins</td></tr>
+            <tr><td class="p-2.5 font-semibold text-white">MISO</td><td class="p-2.5">Central/Midwest/South + Manitoba</td><td class="p-2.5">Eastern</td><td class="p-2.5">Nodal LMP + Seasonal/PRA</td><td class="p-2.5">Wind congestion, LRTP transmission buildout, seams</td></tr>
+            <tr><td class="p-2.5 font-semibold text-white">SPP</td><td class="p-2.5">Plains + Western expansion</td><td class="p-2.5">Eastern &amp; Western</td><td class="p-2.5">Nodal LMP (no central capacity mkt)</td><td class="p-2.5">Multi-interconnection balancing areas linked via DC ties</td></tr>
+            <tr><td class="p-2.5 font-semibold text-white">NYISO</td><td class="p-2.5">New York</td><td class="p-2.5">Eastern</td><td class="p-2.5">Nodal LMP + ICAP</td><td class="p-2.5">Downstate NYC constraints, gas pipeline limits, renewables</td></tr>
+            <tr><td class="p-2.5 font-semibold text-white">ISO-NE</td><td class="p-2.5">New England</td><td class="p-2.5">Eastern</td><td class="p-2.5">Nodal LMP + FCM</td><td class="p-2.5">Winter LNG/pipeline spikes, retirement sensitivity</td></tr>
+            <tr><td class="p-2.5 font-semibold text-white">CAISO</td><td class="p-2.5">California &amp; West</td><td class="p-2.5">Western</td><td class="p-2.5">Nodal LMP + Bilateral RA + WEIM/EDAM</td><td class="p-2.5">Duck curve, evening net-load ramps, import limits</td></tr>
+            <tr><td class="p-2.5 font-semibold text-white">ERCOT</td><td class="p-2.5">Texas</td><td class="p-2.5">Texas (isolated)</td><td class="p-2.5">Nodal SCED + Energy-only/scarcity</td><td class="p-2.5">Extreme weather tails, solar/wind basis, BESS arbitrage</td></tr>
+            <tr><td class="p-2.5 font-semibold text-white">AESO</td><td class="p-2.5">Alberta, Canada</td><td class="p-2.5">Western</td><td class="p-2.5">Pool / Energy-only</td><td class="p-2.5">Industrial load, market-design transitions, scarcity</td></tr>
+            <tr><td class="p-2.5 font-semibold text-white">IESO</td><td class="p-2.5">Ontario, Canada</td><td class="p-2.5">Eastern</td><td class="p-2.5">Nodal LMP + Capacity auction</td><td class="p-2.5">Nuclear refurbishment schedules, hydro/export flows</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Seams mechanics:</strong> Eastern, Western, and Texas grids are largely asynchronous, so cross-border transfers require DC ties or back-to-back converters. Inside the East, neighboring RTOs coordinate via Joint Operating Agreements (JOAs), Market-to-Market (M2M) congestion redispatch, Coordinated Transaction Scheduling (CTS), and loop-flow controls. In the West, balancing authorities rely on WEIM/EDAM and bilateral seams rather than a single RTO.</p>
+    </section>
+
+    <!-- 3. LMP, FTRs & UPLIFT -->
+    <section id="s3" class="chapter scroll-mt-32 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">3. Nodal LMP, Basis, Virtuals, Uplift &amp; FTRs/CRRs</h2>
+      <p><strong>LMP decomposition:</strong> <code>LMP = Marginal Energy + Marginal Congestion + Marginal Losses</code>. Nodes capture local constraints; hubs and load zones aggregate nodes for hedging and retail settlement. <strong>Basis</strong> = <code>Node - Hub</code>.</p>
+      <p><strong>Settlement &amp; convergence:</strong> Day-Ahead (DA) clears financial schedules; Real-Time (RT) settles deviations. Virtual/convergence bids (INC/DEC) arbitrage DA-RT spreads and improve commitment, though they can also amplify volatility if liquidity is thin.</p>
+      <p><strong>Uplift (make-whole payments):</strong> When a unit is committed for reliability or has non-convex startup/no-load/minimum-run costs that LMPs alone do not recover, the RTO pays uplift—allocated across load or deviations.</p>
+      <p><strong>FTRs / CRRs:</strong> Financial Transmission Rights / Congestion Revenue Rights hedge congestion between two points based on DA congestion prices. If outages or topology changes reduce actual congestion rents collected by the RTO, FTRs can suffer <strong>revenue-adequacy shortfalls</strong> (pro-rated payouts).</p>
+    </section>
+
+    <!-- 4. ANCILLARIES & RA -->
+    <section id="s4" class="chapter scroll-mt-32 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">4. Ancillary Services &amp; Resource Adequacy (Capacity)</h2>
+      <p><strong>Ancillary products:</strong> Regulation up/down (AGC second-by-second frequency control), spinning reserves (synchronized, fast response), non-spinning/supplemental reserves, and ramping products. Co-optimization means a battery holding headroom for regulation cannot simultaneously sell 100% of that MW into energy.</p>
+      <p><strong>Resource Adequacy (RA):</strong> Capacity markets (PJM, NYISO, ISO-NE) use demand curves (VRRD) and auctions to pay for reliability; ERCOT relies on energy-only scarcity pricing; CAISO uses bilateral RA obligations alongside WEIM/EDAM. As inverter-based generation rises, accreditation shifts from nameplate MW toward <strong>ELCC</strong> (Effective Load Carrying Capability) or marginal reliability contributions.</p>
+    </section>
+
+    <!-- 5. PCM THEORY -->
+    <section id="s5" class="chapter scroll-mt-32 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">5. Production Cost Modeling Theory (PLEXOS, PROMOD, Aurora)</h2>
+      <p>PCMs solve optimization problems—often Mixed-Integer Programs (MIPs)—to minimize total system cost subject to physics and market rules. Because exact MIPs can take too long on huge grids, analysts monitor the <strong>MIP gap</strong> (optimality bound) and horizon decomposition.</p>
+      <ul class="list-disc pl-5 space-y-1.5">
+        <li><strong>PLEXOS (Energy Exemplar):</strong> Multi-commodity (power, gas, water, H2) and multi-horizon (LT plan, PASA maintenance/adequacy, MT schedule/water values, ST dispatch) with flexible scenario/stochastic structures.</li>
+        <li><strong>PROMOD (Hitachi Energy):</strong> Topology-heavy nodal simulation built around detailed transmission limits, contingencies, and commercial market rules.</li>
+        <li><strong>Aurora:</strong> Widely used for fundamental curves, LTCE (long-term capacity expansion), PPA valuation, and portfolio/storage revenue stacks.</li>
       </ul>
+      <p><strong>Model audit discipline:</strong> Before presenting any curve, check (1) topology/line ratings &amp; hurdle rates, (2) forced/planned outages &amp; derates, (3) fuel/heat-rate curves &amp; gas basis, (4) BESS SOC/efficiency/degradation limits, (5) VoLL scarcity vs. infeasibility penalties, and (6) historical back-tests of spark spreads, curtailment, and basis.</p>
     </section>
 
-    <section id="rtos" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
-      <h2 class="text-xl font-bold text-white">2. The 9 North American ISO/RTO Shorthand &amp; Seams</h2>
-      <p><strong>Count clarity:</strong> 7 ISOs/RTOs operate inside the US (6 FERC-regulated plus ERCOT under Texas oversight). Adding Canada&rsquo;s <strong>AESO</strong> and <strong>IESO</strong> yields the classic 9-operator shorthand (with IRC rosters also noting Nova Scotia&rsquo;s IESO-NS).</p>
-      <ul class="list-disc pl-5 space-y-1">
-        <li><strong>Eastern core:</strong> PJM, MISO, SPP (legacy East), NYISO, ISO-NE, and IESO—linked by JOAs, Market-to-Market (M2M) redispatch, CTS, and loop-flow rules.</li>
-        <li><strong>Western &amp; multi-seam:</strong> CAISO (with WEIM/EDAM), AESO, and SPP&rsquo;s expanded Western footprint (operating SPP East and SPP West balancing areas across DC ties).</li>
-        <li><strong>ERCOT:</strong> Electrically isolated from federal RTO seams; scarcity pricing and weather tails drive basis.</li>
-      </ul>
+    <!-- 6. PPAs, BESS & POLICY -->
+    <section id="s6" class="chapter scroll-mt-32 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">6. PPAs, Battery Storage, Large Loads &amp; Policy</h2>
+      <p><strong>PPA structures:</strong> Pay-as-produced passes shape/basis risk to the buyer; baseload/shaped or proxy-generation PPAs push firming, curtailment, and hedging costs onto the developer/seller.</p>
+      <p><strong>Storage economics:</strong> Value stacks across DA/RT arbitrage, ancillary reserves, capacity credits, and peak-shaving—bounded by round-trip efficiency, duration, and cycle degradation.</p>
+      <p><strong>Queues &amp; policy:</strong> FERC Order 2023/2023-A moved US queues toward cluster studies, deposits, and readiness gates, yet legacy backlogs and transformer lead times still delay COD. Large-load/data-center interconnection, co-location, and cost-allocation dockets—alongside gas/LNG spreads and tax-credit rules—remain key forward price drivers.</p>
     </section>
 
-    <section id="lmp" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
-      <h2 class="text-xl font-bold text-white">3. Nodal LMP, Basis, Uplift &amp; FTRs/CRRs</h2>
-      <p><code>LMP = Marginal Energy + Marginal Congestion + Marginal Losses</code>. Nodes measure local congestion; hubs and zones aggregate nodes for hedging. <strong>Basis</strong> = <code>Node - Hub</code>. Day-Ahead (DA) sets financial schedules; Real-Time (RT) settles deviations; virtual/convergence bids arbitrage DA-RT gaps. <strong>Uplift (make-whole)</strong> covers non-convex startup/min-run costs not recovered by LMPs. <strong>FTRs/CRRs</strong> hedge congestion but face revenue-adequacy shortfalls when outages or topology shifts alter flows.</p>
-    </section
+    <!-- 7. INTERVIEW Q&A -->
+    <section id="s7" class="chapter scroll-mt-32 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <h2 class="text-xl font-bold text-white">7. Interview Q&amp;A Bank &amp; How to Position Your CV</h2>
+      <div class="space-y-3">
+        <div><p class="font-semibold text-sky-400">1. Why does a solar project&rsquo;s capture ratio fall as solar penetration climbs?</p><p>Coincident midday generation depresses clearing prices; evening net-load ramps shift marginal price setting to gas peakers, storage, or scarcity.</p></div>
+        <div><p class="font-semibold text-sky-400">2. What is the difference between congestion and FTR/CRR payouts?</p><p>Congestion is the locational price spread; FTRs pay based on DA congestion, but if outages or topology changes shrink collected congestion rents, payouts can face revenue-adequacy shortfalls.</p></div>
+        <div><p class="font-semibold text-sky-400">3. How do you audit a PCM run that shows sudden VoLL spikes?</p><p>Separate true scarcity (tight reserves, correlated weather outages) from modeling artifacts (unrealistic load/derate inputs, missing imports, or slack/penalty misconfiguration).</p></div>
+        <div><p class="font-semibold text-sky-400">4. How do you answer &ldquo;Do you have hands-on PLEXOS or PROMOD experience?&rdquo;</p><p>State directly that you have not operated commercial PLEXOS/PROMOD licenses yet. Anchor on transferable fundamentals: DAM/RTM spread validation, load-factor forecasting, tariff/contract reconciliation, and disciplined input/output auditing.</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-slate-900 border-t border-slate-800 py-4 px-4 text-xs text-slate-400 text-center">
+    US Power Analyst Master Knowledge &bull; Verify Live Tariffs, OASIS &amp; Dockets for Deal Work
+  </footer>
+
+  <script>
+    const modeBtn = document.getElementById('modeBtn');
+    const pills = Array.from(document.querySelectorAll('.nav-pill'));
+    const chapters = Array.from(document.querySelectorAll('.chapter'));
+    let focusMode = false;
+
+    function setActivePill(id) {
+      pills.forEach(p => {
+        const active = p.dataset.target === id;
+        p.classList.toggle('bg-sky-600', active);
+        p.classList.toggle('text-white', active);
+        p.classList.toggle('bg-slate-800', !active);
+      });
+    }
+
+    function showChapter(id, scroll = true) {
+      if (focusMode) {
+        chapters.forEach(c => c.classList.toggle('hidden', c.id !== id));
+      } else {
+        chapters.forEach(c => c.classList.remove('hidden'));
+      }
+      setActivePill(id);
+      const target = document.getElementById(id);
+      if (target && scroll) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    pills.forEach(p => {
+      p.addEventListener('click', (e) => {
+        e.preventDefault();
+        const id = p.dataset.target;
+        history.replaceState(null, '', '#' + id);
+        showChapter(id, true);
+      });
+    });
+
+    modeBtn.addEventListener('click', () => {
+      focusMode = !focusMode;
+      modeBtn.textContent = focusMode ? 'Mode: Single Chapter' : 'Mode: Scroll All';
+      const current = (location.hash || '#s0').replace('#', '');
+      showChapter(current, false);
+    });
+
+    const initial = (location.hash || '#s0').replace('#', '');
+    setActivePill(initial);
+  </script>
+</body>
+</html>
