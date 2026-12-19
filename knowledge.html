@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>US Power Analyst Complete Handbook — Markets, Modeling &amp; Interviews</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased min-h-screen flex flex-col">
+
+  <header class="bg-slate-900 border-b border-slate-800 sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <h1 class="text-2xl font-bold text-sky-400">US Power Analyst Complete Handbook</h1>
+        <p class="text-xs text-slate-400 mt-0.5">Self-Contained Curriculum: Grid Physics, RTOs, PCMs, PPAs, Policy &amp; Interviews</p>
+      </div>
+      <div class="flex flex-wrap gap-2 text-xs font-medium">
+        <a href="#m1" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">Physics</a>
+        <a href="#m2" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">RTOs &amp; LMP</a>
+        <a href="#m3" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">PCMs</a>
+        <a href="#m4" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">PPAs &amp; BESS</a>
+        <a href="#m5" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">Policy</a>
+        <a href="#m6" class="px-2.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white">Interviews</a>
+        <a href="./index.html" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">&larr; Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8 space-y-8 flex-1 w-full text-sm text-slate-300 leading-relaxed">
+
+    <section id="m1" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">Module 1: Grid Physics, Merit Order &amp; Core Formulas</h2>
+      <p><strong>Supply stack:</strong> Generators submit offer curves ($/MWh by MW block). The ISO dispatches lowest-cost supply first until demand equals generation, respecting thermal limits, ramp rates, and N-1 contingencies.</p>
+      <p><strong>UC vs. ED:</strong> <em>Unit Commitment (SCUC)</em> decides on/off states and startup timing for slow plants; <em>Economic Dispatch (SCED)</em> sets MW output each interval.</p>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><strong>Capacity Factor:</strong> <code>MWh / (MW &times; hours)</code></li>
+        <li><strong>Heat Rate (MMBtu/MWh):</strong> Fuel input per MWh out; lower = more efficient, higher = steeper part-load penalty.</li>
+        <li><strong>Spark Spread ($/MWh):</strong> <code>Power - (Gas &times; Heat Rate)</code>; <strong>Clean Spark Spread</strong> deducts emissions allowance costs.</li>
+        <li><strong>Capture Rate / Price Ratio:</strong> <code>Resource Revenue-Weighted Price / Flat Hub Price</code> (shows solar/wind cannibalization).</li>
+      </ul>
+    </section>
+
+    <section id="m2" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">Module 2: US RTOs, LMP Decomposition, Uplift &amp; FTRs</h2>
+      <p><strong>LMP = Energy + Congestion + Losses.</strong> Nodes capture local bottlenecks; hubs and load zones aggregate nodes for hedging and retail settlement. <strong>Basis</strong> = <code>Node - Hub</code>.</p>
+      <p><strong>DA vs. RT &amp; virtuals:</strong> Day-Ahead locks schedules and financial positions; Real-Time settles deviations. Virtual/convergence bids arbitrage DA-RT gaps, while <strong>uplift (make-whole payments)</strong> covers non-convex startup/min-run costs when prices fall short.</p>
+      <p><strong>FTRs/CRRs:</strong> Hedge congestion risk, but face revenue-adequacy shortfalls when outage patterns or topology changes cut actual transmission rents.</p>
+      <p><strong>Footprint split:</strong> Capacity markets (PJM, NYISO, ISO-NE) vs. energy-only scarcity pricing (ERCOT) vs. bilateral RA + WEIM/EDAM (CAISO).</p>
+    </section>
+
+    <section id="m3" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">Module 3: Production Cost Modeling (PLEXOS, PROMOD, Aurora)</h2>
+      <p>PCMs co-optimize commitment and dispatch to minimize system cost under physical/market rules.</p>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><strong>PLEXOS (Energy Exemplar):</strong> Multi-commodity (power, gas, water, hydrogen) and multi-horizon (LT planning, PASA, MT, ST) with strong scenario/stochastic transparency.</li>
+        <li><strong>PROMOD (Hitachi Energy):</strong> Deep nodal/transmission market simulation built around topology, contingencies, and commercial rules.</li>
+        <li><strong>Aurora:</strong> Fast fundamental curves, LTCE, PPA valuation, and portfolio/storage cases.</li>
+      </ul>
+      <p><strong>Solver &amp; audit terms:</strong> Mixed-Integer Programming (MIP) gaps trade runtime vs. optimality; hurdle/wheeling rates govern seams; Value of Lost Load (VoLL) penalties mask shortages if uninspected. Always audit topology, forced/planned derates, fuel curves, and historical back-tests before trusting 10–20 year curves.</p>
+    </section>
+
+    <section id="m4" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">Module 4: PPAs, Merchant Curves &amp; Battery Storage Economics</h2>
+      <p><strong>PPA shapes:</strong> Pay-as-produced transfers volume/shape and basis risk to the offtaker; baseload/shaped PPAs shift curtailment and firming risk onto the developer.</p>
+      <p><strong>Storage stacks:</strong> Value comes from DA/RT arbitrage, ancillary reserves, capacity credits, and peak-shaving—constrained by round-trip efficiency, state-of-charge windows, degradation, and cycling limits.</p>
+    </section>
+
+    <section id="m5" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">Module 5: Interconnection, Load Growth &amp; 2026 Policy Context</h2>
+      <p><strong>FERC Order 2023 / 2023-A:</strong> Replaced serial queues with cluster studies, readiness deposits, site-control gates, heatmaps, and withdrawal penalties. Paper clocks do not equal COD—legacy backlogs, transformer lead times, and large-load/data-center cost allocation drive schedule risk.</p>
+      <p><strong>Buildout &amp; gas links:</strong> EIA's 2026 outlook highlights ~86 GW of planned utility-scale additions led by solar (43.4 GW), BESS (~24 GW), wind (11.8 GW), and gas (6.3 GW); LNG export pull, tax-credit rules, and state/FERC seams shape merchant spreads.</p>
+    </section>
+
+    <section id="m6" class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <h2 class="text-xl font-bold text-white">Module 6: Interview Q&amp;A Playbook (Consulting &amp; Software)</h2>
+      <div class="space-y-3">
+        <div>
+          <p class="font-semibold text-sky-400">1. Why does solar capture rate drop over time?</p>
+          <p>Coincident midday generation depresses clearing prices; evening net-load ramps shift marginal price setting to gas, storage, or scarcity.</p>
+        </div>
+        <div>
+          <p class="font-semibold text-sky-400">2. What causes uplift/make-whole payments in DA markets?</p>
+          <p>Non-convex startup/minimum-run costs and discrete commitment rules when clearing LMPs alone don't recover a unit's bid costs over its run.</p>
+        </div>
+        <div>
+          <p class="font-semibold text-sky-400">3. How do you explain a PCM run where prices spike to VoLL?</p>
+          <p>Check load/reserve definitions, forced outages, transfer limits, and penalty/slack settings first—distinguish true scarcity from modeling infeasibility.</p>
+        </div>
+        <div>
+          <p class="font-semibold text-sky-400">4. How do you position your background without claiming PLEXOS/PROMOD mastery?</p>
+          <p>Anchor on commercial reconciliation, DAM/RTM spread checks, and load-factor forecasting; state clearly that PCM syntax is new while market-clearing and audit instincts transfer directly.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-slate-900 border-t border-slate-800 py-4 px-4 text-xs text-slate-400 text-center">
+    US Power Analyst Complete Handbook &bull; Local Reference (Verify Live OASIS / Tariff Dockets for Deal Decisions)
+  </footer>
+</body>
+</html>
